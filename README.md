@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi, I'm Filippo — a Statistics graduate from the University of Padova (103/110) with a focus on data science and statistical modelling.
+I'm currently documenting my thesis project on multivariate analysis of visual cortex cytoarchitecture across mammal species (R, clustering, PERMANOVA, CCA).
+
+Skills: R (tidyverse, ggplot2, clustering, time series, regressions, multivarite analysis,...) · Python (pandas, numpy) · SQL · Excel
+
+Working on: thesis repository · DataCamp Associate Data Scientist certification
 
 <!--
 **DeBoni03/DeBoni03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
